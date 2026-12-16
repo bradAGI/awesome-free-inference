@@ -36,7 +36,9 @@
 
 ---
 
-## Tier 1: Truly Free (No Credit Card, No Expiry)
+## Tier 1: Truly Free
+  * [GrexLabs](https://grexlabs.in) - OpenAI-compatible LLM API gateway routing 304+ models from 25 labs through one endpoint. Free unlimited tier with 21 keyless free models, no API key required, no credit card. [#opensource](https://github.com/grexlabs/Grexlabs)
+ (No Credit Card, No Expiry)
 
 ### Google AI Studio
 
